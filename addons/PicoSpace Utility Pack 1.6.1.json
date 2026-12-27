@@ -1,0 +1,405 @@
+{
+  "AddonVersion": 1,
+  "PackName": "PicoSpace_Utility",
+  "TreeName": "PicoSpace Engineering",
+  "Version": "1.0.0",
+  "Author": "Duckkowski",
+  "Description": "Full CareerMod integration for PicoSpace Utility Pack (24 parts across 8 tech nodes: landing gear, solar arrays, rovers, colony welds, elevators, and crawler tracks).",
+  "RequiredModId": "",
+  "RequiredPartNames": [
+    "ATV Wheel",
+    "Folding Landing Legs",
+    "Weld",
+    "Rover Core",
+    "Crawler Track"
+  ],
+  "Parts": [
+    {
+      "PartName": "THE FLAG",
+      "BaseCost": 80.0,
+      "Tier": 0,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_root",
+      "Notes": "Flag for claiming a location"
+    },
+    {
+      "PartName": "Vent Tank",
+      "BaseCost": 120.0,
+      "Tier": 0,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_root",
+      "Notes": "Vent Port (10 Second Bursts)"
+    },
+    {
+      "PartName": "Decent Stabilier",
+      "BaseCost": 180.0,
+      "Tier": 0,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_root",
+      "Notes": "Descent Stabilizer"
+    },
+    {
+      "PartName": "Universal LES",
+      "BaseCost": 450.0,
+      "Tier": 1,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_launch_ops",
+      "Notes": "Launch Escape System"
+    },
+    {
+      "PartName": "Umbilical",
+      "BaseCost": 380.0,
+      "Tier": 1,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_launch_ops",
+      "Notes": "Umbilical Cord"
+    },
+    {
+      "PartName": "Fuel Port",
+      "BaseCost": 160.0,
+      "Tier": 1,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_launch_ops",
+      "Notes": "Connects fuel tanks and balances levels"
+    },
+    {
+      "PartName": "Folding Landing Legs",
+      "BaseCost": 220.0,
+      "Tier": 1,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_light",
+      "Notes": "Basic Folding Landing Gear"
+    },
+    {
+      "PartName": "Vertical Landing Gear Small",
+      "BaseCost": 240.0,
+      "Tier": 1,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_light",
+      "Notes": "Small Vertical Landing Gear"
+    },
+    {
+      "PartName": "Vertical Landing Gear",
+      "BaseCost": 340.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_light",
+      "Notes": "Medium Vertical Landing Gear"
+    },
+    {
+      "PartName": "Circular Solar Panel System",
+      "BaseCost": 360.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_solar",
+      "Notes": "Pico's Circular Solar Panel"
+    },
+    {
+      "PartName": "Deployable Solar Panels",
+      "BaseCost": 520.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_solar",
+      "Notes": "Fold-out Segmented Solar Panels"
+    },
+    {
+      "PartName": "Vertical Landing Gear Large",
+      "BaseCost": 500.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_heavy",
+      "Notes": "Large Vertical Landing Gear"
+    },
+    {
+      "PartName": "Wheeled Landing Gear",
+      "BaseCost": 420.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_heavy",
+      "Notes": "Wheeled Landing Gear for orbiters and planes"
+    },
+    {
+      "PartName": "Wheeled Landing Gear Heavy",
+      "BaseCost": 750.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_landing_heavy",
+      "Notes": "Large Landing Gear Wheels"
+    },
+    {
+      "PartName": "Rover Core",
+      "BaseCost": 480.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_rovers",
+      "Notes": "Zero-torque rover core with built-in wheels"
+    },
+    {
+      "PartName": "HTV Wheel",
+      "BaseCost": 320.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_rovers",
+      "Notes": "Crater Rover Wheel"
+    },
+    {
+      "PartName": "ATV Wheel",
+      "BaseCost": 480.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_rovers",
+      "Notes": "All Terrain Rover Wheel"
+    },
+    {
+      "PartName": "Weld",
+      "BaseCost": 260.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_colony_ops",
+      "Notes": "Colony Weld permanent docking port"
+    },
+    {
+      "PartName": "Hidden Docking Port",
+      "BaseCost": 420.0,
+      "Tier": 2,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_colony_ops",
+      "Notes": "Stealth docking port disguised as tank"
+    },
+    {
+      "PartName": "Drop Elevator",
+      "BaseCost": 680.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_colony_ops",
+      "Notes": "Lowers cargo out of a ship"
+    },
+    {
+      "PartName": "Lift Elevator",
+      "BaseCost": 680.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_colony_ops",
+      "Notes": "Lifts and loads cargo into ships"
+    },
+    {
+      "PartName": "Trolley Wheel",
+      "BaseCost": 450.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_heavy_logistics",
+      "Notes": "Track trolley wheel for colonies"
+    },
+    {
+      "PartName": "Trolley Crane 1",
+      "BaseCost": 650.0,
+      "Tier": 3,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_heavy_logistics",
+      "Notes": "Trolley Crane for moving rocket parts"
+    },
+    {
+      "PartName": "Crawler Track",
+      "BaseCost": 1200.0,
+      "Tier": 4,
+      "ScaleWithSize": false,
+      "IsFuelTank": false,
+      "NodeId": "picospace_heavy_logistics",
+      "Notes": "Heavy pad crawler track (~500T capacity)"
+    }
+  ],
+  "Nodes": [
+    {
+      "Id": "picospace_root",
+      "Title": "PicoSpace Basics",
+      "Description": "Starter utility gear: mission flag, fuel vent port, and descent stabilizer.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 0.0,
+      "Parents": [],
+      "UnlockedParts": [
+        "THE FLAG",
+        "Vent Tank",
+        "Decent Stabilier"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 40.0,
+      "Y": 220.0,
+      "IsRoot": true,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_launch_ops",
+      "Title": "Launchpad & Safety",
+      "Description": "Pad umbilical cords, fuel balancing ports, and a universal launch escape system.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 15.0,
+      "Parents": [
+        "picospace_root"
+      ],
+      "UnlockedParts": [
+        "Universal LES",
+        "Umbilical",
+        "Fuel Port"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 240.0,
+      "Y": 100.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_landing_light",
+      "Title": "Compact Landing Gear",
+      "Description": "Folding legs and compact vertical landing gear for small to medium landers.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 20.0,
+      "Parents": [
+        "picospace_root"
+      ],
+      "UnlockedParts": [
+        "Folding Landing Legs",
+        "Vertical Landing Gear Small",
+        "Vertical Landing Gear"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 240.0,
+      "Y": 220.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_solar",
+      "Title": "Advanced Solar Arrays",
+      "Description": "Circular and fold-out segmented solar panels with protective launch covers.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 25.0,
+      "Parents": [
+        "picospace_root"
+      ],
+      "UnlockedParts": [
+        "Circular Solar Panel System",
+        "Deployable Solar Panels"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 240.0,
+      "Y": 340.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_landing_heavy",
+      "Title": "Heavy & Wheeled Gear",
+      "Description": "Heavy vertical gear and wheeled landing gear for spaceplanes and heavy landers.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 45.0,
+      "Parents": [
+        "picospace_landing_light"
+      ],
+      "UnlockedParts": [
+        "Vertical Landing Gear Large",
+        "Wheeled Landing Gear",
+        "Wheeled Landing Gear Heavy"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 460.0,
+      "Y": 180.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_rovers",
+      "Title": "Surface Rovers",
+      "Description": "Dedicated rover core plus crater and all-terrain rover wheels for planetary driving.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 40.0,
+      "Parents": [
+        "picospace_landing_light",
+        "picospace_solar"
+      ],
+      "UnlockedParts": [
+        "Rover Core",
+        "HTV Wheel",
+        "ATV Wheel"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 460.0,
+      "Y": 320.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_colony_ops",
+      "Title": "Colony Construction",
+      "Description": "Permanent colony welds, hidden docking ports, and cargo drop/lift elevators.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 65.0,
+      "Parents": [
+        "picospace_launch_ops",
+        "picospace_landing_heavy"
+      ],
+      "UnlockedParts": [
+        "Weld",
+        "Hidden Docking Port",
+        "Drop Elevator",
+        "Lift Elevator"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 680.0,
+      "Y": 220.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    },
+    {
+      "Id": "picospace_heavy_logistics",
+      "Title": "Heavy Cranes & Crawlers",
+      "Description": "Track trolley wheels, cranes, and 500T crawler tracks for massive base logistics.",
+      "Branch": "PicoSpace Engineering",
+      "ScienceCost": 95.0,
+      "Parents": [
+        "picospace_colony_ops",
+        "picospace_rovers"
+      ],
+      "UnlockedParts": [
+        "Trolley Wheel",
+        "Trolley Crane 1",
+        "Crawler Track"
+      ],
+      "UpgradeType": "",
+      "UpgradeLevel": 0,
+      "X": 900.0,
+      "Y": 260.0,
+      "IsRoot": false,
+      "PositionLocked": false
+    }
+  ]
+}
