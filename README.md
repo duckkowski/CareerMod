@@ -17,4 +17,4 @@ Adds a separate **Career** world mode next to Sandbox with its own economy, tech
 4. Launch the game and create a new world with **Career** mode selected.
 
 ## Current version
-`v0.3.1` (WIP)
+`v3.1.0` — see [CHANGELOG.md](CHANGELOG.md)
